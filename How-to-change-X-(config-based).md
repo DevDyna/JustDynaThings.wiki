@@ -1,4 +1,6 @@
-Many features are editable via configs so you need to go to search on `/config/justdynathings-<type>.toml`
+Many features are editable via configs so you need to go to search
+
+`/config/justdynathings-<type>.toml`
 
 type:
 - common (blockentity properties/events/client-server things)
